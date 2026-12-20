@@ -36,7 +36,7 @@
               aiomqtt
               jeepney
             ];
-            # These reach the host's own org.freedesktop.systemd1: they assert on a live login-manager proxy, and two of them take a real inhibitor lock through _run.
+            # These reach the host's logind service: they assert on a live login-manager proxy, and two of them take a real inhibitor lock through _run.
             disabledTests = [
               "test_get_login_manager_proxy"
               "test__run_authentication"

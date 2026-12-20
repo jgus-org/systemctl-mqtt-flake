@@ -4,12 +4,12 @@ A Nix flake that builds [systemctl-mqtt](https://github.com/fphammerle/systemctl
 
 ## Outputs
 
-| Attribute | What you get |
-| --- | --- |
-| `packages.<system>.default` | The package; `bin/systemctl-mqtt` is the client. |
-| `packages.<system>.systemctl-mqtt` | The same package under its own name. |
+| Attribute                                                               | What you get                                                                   |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| `packages.<system>.default`                                             | The package; `bin/systemctl-mqtt` is the client.                               |
+| `packages.<system>.systemctl-mqtt`                                      | The same package under its own name.                                           |
 | `packages.<system>.update-version`, `packages.<system>.update-branches` | Maintenance outputs that move the pin; neither is needed to consume the flake. |
-| `formatter.<system>`, `checks.<system>.formatting` | This flake's own files. |
+| `formatter.<system>`, `checks.<system>.formatting`                      | This flake's own files.                                                        |
 
 ```nix
 inputs.systemctl-mqtt = {
